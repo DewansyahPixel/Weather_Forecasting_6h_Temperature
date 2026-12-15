@@ -4,7 +4,7 @@ Memprediksi suhu udara 6 jam ke depan dari data cuaca per jam menggunakan model 
 
 [![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1X5pMROQwN9vfai6Z8Y2HBPQlwpuDkKe6?usp=sharing)
 
-![Preview](preview.png)
+![Preview]([preview.png](https://github.com/DewansyahPixel/Weather_Forecasting_6h_Temperature/blob/main/preview.png))
 
 ## 🎯 Tujuan
 Membangun model prediksi suhu `+6 jam` yang akurat dan mudah diinterpretasi, serta mengetahui fitur apa yang paling berpengaruh.
