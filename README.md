@@ -2,7 +2,7 @@
 
 Memprediksi suhu udara 6 jam ke depan dari data cuaca per jam menggunakan model linear terregularisasi, dengan strategi validasi kronologis untuk mencegah data leakage.
 
-[![Open In Colab](https://colab.research.google.com/drive/1X5pMROQwN9vfai6Z8Y2HBPQlwpuDkKe6?usp=sharing)]
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1X5pMROQwN9vfai6Z8Y2HBPQlwpuDkKe6?usp=sharing)
 
 ![Preview](preview.png)
 
